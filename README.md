@@ -2,6 +2,9 @@
 
 **AI-based menu recommendation system · Case study: Camelia Café & Restaurant, Kigali.**
 
+## My role
+I built the frontend and backend. I used AI tools, including Claude, to help with design and code, then reviewed and tested the work.
+
 A customer answers five quick questions — diet, spice, budget, cuisine, occasion — and a
 hybrid AI ranker scores every available dish, returning the top five with a match score and
 a plain-English reason. The restaurant manages the menu, orders and analytics from an admin
