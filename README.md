@@ -10,7 +10,6 @@ dashboard.
 Stack: **React 18 + Vite + TypeScript + Tailwind CSS 4** · **FastAPI + SQLAlchemy + scikit-learn**
 · **SQLite locally / PostgreSQL in production**.
 
-> Demo accounts — Admin: `admin@camelia.rw` / `Admin123` · Customer: `customer@camelia.rw` / `Customer123`.
 > The dish names, sections and prices are transcribed from the restaurant's printed menu.
 > Confirm them with Camelia before publishing prices.
 
